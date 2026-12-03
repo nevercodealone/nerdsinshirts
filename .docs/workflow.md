@@ -66,6 +66,10 @@ CI (`.github/workflows/deploy.yml`) runs `npm ci`, `npm run check` and `npm run 
 2. Report the commit hashes and the push range. Don't open PRs, don't push upstream, and don't poll the live site. A push to the fork doesn't deploy, so never say something is live.
 3. If the permission system blocks the push, don't work around it. Report the commits and ask Roland to run `! git push origin main`.
 
+### Tracked agent files
+
+`.opencode/` holds the project skills, for example the content intake skill, and is tracked on purpose. Roland's global gitignore (`~/.gitignore_global`) ignores `.opencode/` in every repo, so the repo `.gitignore` re-includes it with `!.opencode/`. Don't remove that line; `git check-ignore -v <path>` shows which rule matches. `AGENTS.md`, `.docs/` and `openspec/` are tracked as well.
+
 ### Publishing content ("make it live")
 
 There is no draft state. An article or glossary term is published by adding its file and pushing.
