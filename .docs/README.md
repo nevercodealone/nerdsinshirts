@@ -20,6 +20,7 @@ Rules for everyone working on nerdsinshirts.de, human or agent. Read the file fo
 | Task | Read |
 |---|---|
 | Add an article delivered in Downloads | [agentic-coding-news.md](agentic-coding-news.md#intake-from-downloads) |
+| Run the content intake skill (article, term or image from Downloads) | [`.opencode/skill/content-intake/SKILL.md`](../.opencode/skill/content-intake/SKILL.md) |
 | Add a glossary term | [glossar.md](glossar.md) |
 | Change UI or CSS | [styling.md](styling.md), then [workflow.md](workflow.md#verify-ui-changes) |
 | Commit, push, "make it live" | [workflow.md](workflow.md#git-commit-and-push) |
