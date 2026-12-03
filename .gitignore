@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# project skills must escape ~/.gitignore_global, which ignores .opencode/
+!.opencode/
