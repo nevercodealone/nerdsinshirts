@@ -68,7 +68,7 @@ CI (`.github/workflows/deploy.yml`) runs `npm ci`, `npm run check` and `npm run 
 
 ### Tracked agent files
 
-`.opencode/` holds the project skills, for example the content intake skill, and is tracked on purpose. Roland's global gitignore (`~/.gitignore_global`) ignores `.opencode/` in every repo, so the repo `.gitignore` re-includes it with `!.opencode/`. Don't remove that line; `git check-ignore -v <path>` shows which rule matches. `AGENTS.md`, `.docs/` and `openspec/` are tracked as well.
+`.opencode/` holds the project skills, for example the content intake skill, and is tracked on purpose. Roland's global gitignore (`~/.gitignore_global`) ignores `.opencode/` in every repo, so the repo `.gitignore` re-includes it with `!.opencode/`. Don't remove that line; `git check-ignore -v <path>` shows which rule matches. `.claude/skills/content-intake` is a symlink to the opencode skill so Claude Code finds it as `/content-intake`; edit the files under `.opencode/` only. `AGENTS.md`, `.docs/` and `openspec/` are tracked as well.
 
 ### Publishing content ("make it live")
 
