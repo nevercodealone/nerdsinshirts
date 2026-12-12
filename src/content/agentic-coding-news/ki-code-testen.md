@@ -8,6 +8,8 @@ tags:
   - Testing
   - Verifikation
 workshop: developer
+image: "./_bilder/ki-code-testen-header.jpg"
+imageAlt: "Grünes Comic bei Nacht am Hockenheimring, Kameradrohnen filmen einen Agent auf seiner Testrunde, im Ziel leuchtet ein grüner Haken"
 tldr: "Wenn Agents mehr Code schreiben, als Menschen lesen können, wird der Nachweis zum Engpass. Das Claude Code Team setzt deshalb auf Tests, die der Agent selbst ausführt: End to End Tests als Wahrheit, Property Based Tests und schnelle, deterministische Testläufe."
 quoteText: "When generating software at a faster rate than you can review it, the bottleneck shifts to proving that it works."
 quoteAuthor: "Addy Osmani"
