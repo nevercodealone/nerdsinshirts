@@ -8,6 +8,8 @@ tags:
   - Verifikation
   - Best Practices
 workshop: developer
+image: "./_bilder/kritisches-denken-ki-agenten-header.jpg"
+imageAlt: "Grünes Comic bei Nacht am Hockenheimring, ein Mechaniker prüft den Rennwagen mit Taschenlampe und liest rohe Telemetriedaten"
 tldr: "Addy Osmani aus dem Claude Code Team warnt vor kognitiver Kapitulation: Wer Agents viel arbeiten lässt, prüft irgendwann nicht mehr. Seine Antwort sind einfache Gewohnheiten. Vorher eine Vermutung aufschreiben, Belege vor der Zusammenfassung lesen, fragen, was ein grüner Test nicht prüft."
 quoteText: "You may offload the work and much of the auditing, but not the accountability."
 quoteAuthor: "Addy Osmani"
