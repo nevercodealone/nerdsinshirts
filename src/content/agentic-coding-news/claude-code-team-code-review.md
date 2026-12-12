@@ -8,6 +8,8 @@ tags:
   - Code Review
   - Verifikation
 workshop: developer
+image: "./_bilder/claude-code-team-code-review-header.jpg"
+imageAlt: "Grünes Comic bei Nacht am Hockenheimring, ein Rennwagen aus Code fährt durch Prüftore mit Roboter, Drohnen und Streckenposten"
 tldr: "Claude schreibt rund 90 Prozent des Codes von Claude Code, Menschen können das nicht mehr Zeile für Zeile lesen. Das Team prüft deshalb in Schichten: Der Agent testet sich selbst, KI Reviewer suchen Fehler, und wie viele Menschen freigeben, hängt vom Risiko der Änderung ab."
 quoteText: "I could not imagine being productive without Claude Code Review."
 quoteAuthor: "Boris Cherny"
