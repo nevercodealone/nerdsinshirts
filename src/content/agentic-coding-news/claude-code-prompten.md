@@ -8,6 +8,8 @@ tags:
   - Claude Code
   - Agentic Coding
 workshop: developer
+image: "./_bilder/claude-code-prompten-header.jpg"
+imageAlt: "Grünes Comic bei Nacht am Hockenheimring, ein Ingenieur zeigt dem Rennwagen drei Tafeln mit Ziel, Drehzahl und Zielflagge"
 tldr: "Laut Boris Cherny gibt es beim Prompting keine Geheimnisse mehr. Ein Modell braucht drei Dinge: was es tun soll, wie viel Aufwand es treiben soll und wie es prüft, ob das Ergebnis stimmt. Den Aufwand steuert man heute über das Effort Level und ultrathink, alte Prompt Regeln gehören ausgemistet."
 quoteText: "Talk to Claude the way you would a coworker. There's no secret to prompting."
 quoteAuthor: "Boris Cherny"
