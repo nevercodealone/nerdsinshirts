@@ -8,6 +8,8 @@ tags:
   - Kontext
   - Kosten
 workshop: developer
+image: "./_bilder/claude-code-kosten-header.jpg"
+imageAlt: "Grünes Comic bei Nacht am Hockenheimring, Roboter tanken Token, eine Presse drückt einen langen Chatverlauf zu einem kleinen Würfel"
 tldr: "Claude Code schickt bei jeder Nachricht die ganze bisherige Unterhaltung an das Modell. Wer Cache, Compaction, Effort und Subagents versteht, spart Nutzung. Seit Mitte Oktober gibt es dazu Idle Compaction, eine Warnung beim Fortsetzen und viele Berichte über zu schnell leere Limits. Anthropic fand dafür keine einzelne Ursache."
 quoteText: "auto-compact does summarize. When it runs, your whole conversation is replaced by a short summary."
 quoteAuthor: "Lydia Hallie"
