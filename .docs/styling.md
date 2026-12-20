@@ -19,9 +19,21 @@ Material Symbols icons are loaded in `Layout.astro`. In ads and anywhere the mea
 ## Where styles go
 
 - **Default: Tailwind utility classes in the markup.** All new styles go there, on block components and news pages alike. Example: the header images on the article page and overview.
-- **Exception: named classes in `@layer components`** in `global.css`, only for HTML we don't write as Astro markup: Markdown prose (`.news-prose`) and the workshop block, which is generated as an HTML string (`.workshop-block*`). The existing `.news-*` classes stay; don't add new ones. Glossary pages reuse them (`news-sheet`, `news-title`, `news-tldr`, `news-prose`, `news-faq`, `news-sources`); glossary links in prose are styled through the `a[data-glossar]` attribute, not a class.
+- **Exception: named classes in `@layer components`** in `global.css`, only for HTML that cannot carry utility markup: the Markdown prose (`.news-*`) and HTML generated as strings in `src/lib` (`.workshop-block*`, `.workshop-table*`). The strings keep short class names so the HTML stays readable; their definitions are written with `@apply` utilities and design tokens. The existing `.news-*` classes stay; don't add new ones. Glossary links in prose are styled through the `a[data-glossar]` attribute, not a class.
 - `@layer components` keeps utilities able to override component styles. Don't use `!important` (the only exception is the code block background over Shiki's inline style).
 - Prose rules target direct children (`.news-prose > ul`, `.news-prose > :not(.workshop-block) a`) so they don't leak into the injected workshop block.
+
+## Breakpoints
+
+- One breakpoint system: the Tailwind tokens, `sm` 40rem, `md` 48rem, `lg` 64rem. New media queries use exactly these widths, in components or in `@layer components` CSS.
+- The older `36rem` and `44rem` queries (mini ad, news sheet) stay until their component is next reworked; don't add new custom widths.
+
+## Images in prose
+
+- Markdown images render as `<p><img …></p>` with their intrinsic `width`/`height` attributes; Astro optimizes them. Below `md` they stack, centered, capped at `min(100%, 30rem)`.
+- From `md`, an image-only paragraph directly after the H1 or a section heading floats left (`.news-prose h1 + p > img:only-child` in `global.css`), width 33% capped at 20rem, and the section text wraps around it. `.news-prose h2` clears the floats, so every section starts below the previous image. The measure stays at 65–75 characters (WCAG 1.4.8 caps it at 80).
+- A page whose opening photo should wrap with the intro puts that image right after the H1 (see `ueber-uns.md`); DOM order is the reading order, floats only move the image visually (WCAG technique G57).
+- No `<figure>`/`<figcaption>` for uncaptioned prose images; the paragraph is valid and the alt text names what matters. Alt text is brief and contextual: the name is enough when the prose already introduces the person (WAI alt decision tree).
 
 ## Behavior without JavaScript
 
