@@ -13,13 +13,15 @@
 
 ```
 src/
-  content.config.ts          Zod schemas for all collections (pages, agenticCodingNews, glossar)
+  content.config.ts          Zod schemas for all collections (pages, prosePages, agenticCodingNews, glossar)
   content/
     pages/*.md               Block based pages (frontmatter only)
+    prose-pages/             Prose pages (Über uns), images in _bilder/
     agentic-coding-news/     Obsidian vault, one article per <slug>.md
     glossar/                 One glossary term per <slug>.md
   pages/                     Routes (.astro, .ts endpoints)
     index.astro              Start page -> pages/home.md
+    ueber-uns.astro          Über uns -> prose-pages/ueber-uns.md
     agentic-coding-news/     Overview, [slug].astro, rss.xml.ts
     glossar/                 Overview, [slug].astro
     robots.txt.ts            robots.txt with the sitemap URL
@@ -32,6 +34,7 @@ src/
     glossar/                 Provider badges and term cards
   lib/                       Pure helpers, no UI
     agentic-coding-news.ts   getNews, newsUrl, formatDate, readingMinutes, authors, ...
+    workshop-table.ts        workshopTableHtml, hasInlineWorkshopTable, Sätteri plugin
     workshop-inline-ad.ts    workshopBlockHtml, trackedUrl, Sätteri plugin
     glossar.ts               getGlossar, glossarUrl, resolveBegriffe, articlesFor, ...
     glossar-links.ts         Sätteri plugin for links to /glossar/<slug>/
@@ -45,7 +48,7 @@ openspec/changes/            Specs for larger changes
 ## Rules
 
 - **Routes stay thin.** A route loads data and composes components. Logic goes in `src/lib/`, data in `src/data/` or content files.
-- **`src/lib/` has no Astro components** and no side effects at import time. The two Markdown plugin files, `workshop-inline-ad.ts` and `glossar-links.ts`, are imported by `astro.config.mjs` and must not import `astro:*` modules (directly or through another file). The other lib files may use `astro:content`.
+- **`src/lib/` has no Astro components** and no side effects at import time. The Markdown plugin files, `workshop-inline-ad.ts`, `workshop-table.ts` and `glossar-links.ts`, are imported by `astro.config.mjs` and must not import `astro:*` modules (directly or through another file). The other lib files may use `astro:content`.
 - **One layout.** Every page uses `Layout.astro`. Extend it through props (`title`, `description`, `image`, `ogType`) or the `head` slot, never with a second layout.
 - **No client JavaScript** unless a feature can't work without it. The only scripts today are Matomo and the matrix rain in `Layout.astro`.
 - **No new dependency** without a reason in the commit or spec. Pin anything that Astro itself depends on to the version Astro ships.
