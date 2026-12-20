@@ -10,6 +10,7 @@ Rules for everyone working on nerdsinshirts.de, human or agent. Read the file fo
 | [agentic-coding-news.md](agentic-coding-news.md) | Articles, Obsidian vault, frontmatter, workshop ads |
 | [glossar.md](glossar.md) | Glossary terms, frontmatter, linking, tooltip |
 | [content.md](content.md) | What text may appear on the site and where it comes from |
+| [../GLOSSARY.md](../GLOSSARY.md) | Canonical project terms (authored Markdown, generated HTML, workshop facts, …) |
 | [styling.md](styling.md) | Tokens, fonts, layout, mobile first |
 | [seo.md](seo.md) | Meta tags, structured data, sitemap, RSS |
 | [workflow.md](workflow.md) | Dev server, checks, verification, git, deploy, specs |
