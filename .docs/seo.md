@@ -28,6 +28,13 @@ Since 2023, Google shows FAQ rich results mainly for authoritative government an
 - No image of their own: the default site image is used.
 - Build JSON-LD script content with `jsonLd()` from `src/lib/agentic-coding-news.ts`. It escapes `<`, so content can't close the script tag.
 
+## Prose pages (Über uns)
+
+- Meta data via `Layout.astro` only: `title`, `description`, canonical, og and twitter, `ogType` website.
+- No image of their own: the default site image is used, like glossary pages. Body images do not become og images.
+- No structured data in version 1 (see `openspec/changes/add-ueber-uns/`).
+- The page appears in the sitemap automatically, never in the RSS feed.
+
 ## Feeds and indexes
 
 | File | Contains |

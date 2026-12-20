@@ -3,7 +3,7 @@ import { NEWS_BASE } from '../lib/agentic-coding-news';
 import { GLOSSAR_BASE } from '../lib/glossar-links';
 
 interface Props {
-  current: 'home' | 'overview' | 'article' | 'glossar' | 'glossar-entry';
+  current: 'home' | 'overview' | 'article' | 'glossar' | 'glossar-entry' | 'ueber-uns';
 }
 
 const { current } = Astro.props;
@@ -18,6 +18,7 @@ const items = [
   { label: 'Startseite', href: '/', page: 'home', section: undefined },
   { label: 'Agentic Coding News', href: NEWS_BASE, page: 'overview', section: 'article' },
   { label: 'Glossar', href: GLOSSAR_BASE, page: 'glossar', section: 'glossar-entry' },
+  { label: 'Über uns', href: '/ueber-uns/', page: 'ueber-uns', section: undefined },
 ] as const;
 ---
 

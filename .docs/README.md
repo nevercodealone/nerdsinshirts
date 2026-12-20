@@ -6,9 +6,11 @@ Rules for everyone working on nerdsinshirts.de, human or agent. Read the file fo
 |---|---|
 | [architecture.md](architecture.md) | Stack, folder map, how a request becomes a page |
 | [pages-and-blocks.md](pages-and-blocks.md) | Block based pages (start page and future pages) |
+| [prose-pages.md](prose-pages.md) | Prose pages (Über uns), marker, images, intake |
 | [agentic-coding-news.md](agentic-coding-news.md) | Articles, Obsidian vault, frontmatter, workshop ads |
 | [glossar.md](glossar.md) | Glossary terms, frontmatter, linking, tooltip |
 | [content.md](content.md) | What text may appear on the site and where it comes from |
+| [../GLOSSARY.md](../GLOSSARY.md) | Canonical project terms (authored Markdown, generated HTML, workshop facts, …) |
 | [styling.md](styling.md) | Tokens, fonts, layout, mobile first |
 | [seo.md](seo.md) | Meta tags, structured data, sitemap, RSS |
 | [workflow.md](workflow.md) | Dev server, checks, verification, git, deploy, specs |
@@ -22,6 +24,7 @@ Rules for everyone working on nerdsinshirts.de, human or agent. Read the file fo
 | Add an article delivered in Downloads | [agentic-coding-news.md](agentic-coding-news.md#intake-from-downloads) |
 | Run the content intake skill (article, term or image from Downloads) | [`.opencode/skill/content-intake/SKILL.md`](../.opencode/skill/content-intake/SKILL.md), in Claude Code as `/content-intake` |
 | Add a glossary term | [glossar.md](glossar.md) |
+| Add or change a prose page (Über uns) | [prose-pages.md](prose-pages.md) |
 | Change UI or CSS | [styling.md](styling.md), then [workflow.md](workflow.md#verify-ui-changes) |
 | Commit, push, "make it live" | [workflow.md](workflow.md#git-commit-and-push) |
 | Add a block or page | [pages-and-blocks.md](pages-and-blocks.md) |

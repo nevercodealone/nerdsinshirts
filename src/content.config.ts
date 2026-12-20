@@ -67,6 +67,14 @@ const pages = defineCollection({
   }),
 });
 
+const prosePages = defineCollection({
+  loader: glob({ base: './src/content/prose-pages', pattern: ['*.md', '!_*.md'] }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string().min(80).max(160),
+  }),
+});
+
 const agenticCodingNews = defineCollection({
   loader: glob({
     base: './src/content/agentic-coding-news',
@@ -155,4 +163,4 @@ const glossar = defineCollection({
     }),
 });
 
-export const collections = { pages, agenticCodingNews, glossar };
+export const collections = { pages, prosePages, agenticCodingNews, glossar };

@@ -7,7 +7,7 @@
 | `src/content/**/*.md` | All page and article copy |
 | `src/data/workshops.ts` | Workshop titles, trainers, intros, formats, learning goals |
 | `authors` in `src/lib/agentic-coding-news.ts` | Author names and profile links |
-| Components | Fixed UI labels only: "Häufige Fragen", "Quellen", "> kurz gesagt", "Glossar", "Begriffe in diesem Artikel", "In unseren Artikeln", "Verwandte Begriffe", "Offizielle Doku von …", provider names ("Claude Code", "Codex"), breadcrumb and navigation labels, the two empty states ("Die ersten Artikel erscheinen in Kürze.", "Die ersten Begriffe erscheinen in Kürze."), aria labels |
+| Components | Fixed UI labels only: "Häufige Fragen", "Quellen", "> kurz gesagt", "Glossar", "Begriffe in diesem Artikel", "In unseren Artikeln", "Verwandte Begriffe", "Offizielle Doku von …", provider names ("Claude Code", "Codex"), "Über uns", "Trainer", "NCA KI Workshops" (aria), breadcrumb and navigation labels, the two empty states ("Die ersten Artikel erscheinen in Kürze.", "Die ersten Begriffe erscheinen in Kürze."), aria labels |
 
 Anything else is invented content and not allowed.
 
