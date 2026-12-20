@@ -5,11 +5,11 @@ description: "Benjamin Klein und Roland Golla sind die Nerds in Shirts. Sie erkl
 
 # Wir sind Benjamin Klein und Roland Golla, die Nerds in Shirts
 
+![Benjamin Klein und Roland Golla in Nerd Shirts vor der Haupttribüne am Hockenheimring](./_bilder/ueber-uns-nerds-in-shirts.jpg)
+
 Wir erklären Agentic Coding mit Claude Code und Codex auf Deutsch und geben KI Workshops in Unternehmen. Benjamin arbeitet mit den Developern, Roland mit allen anderen Abteilungen. Code schreiben wir beide seit Anfang der 2000er.
 
 Ihr sucht einen Workshop für euer Team? [Schreibt uns](mailto:nerdsinshirts@nevercodealone.de), das Vorgespräch ist kostenlos.
-
-![Benjamin Klein und Roland Golla in Nerd Shirts vor der Haupttribüne am Hockenheimring](./_bilder/ueber-uns-nerds-in-shirts.jpg)
 
 ## Benjamin Klein zeigt Developern Agentic Coding
 
