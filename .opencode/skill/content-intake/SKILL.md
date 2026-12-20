@@ -1,15 +1,15 @@
 ---
 name: content-intake
-description: "Intake workflow for content Roland delivers in ~/Downloads. Use this skill whenever he says there is a new article, glossary term or header image in the Downloads folder, asks to 'take it in', 'add the article', 'intake', or hands over a delivered Markdown file and image — even if he does not say 'skill'. It validates the frontmatter against src/content.config.ts, converts header images to 1200×630, and runs the full check and build verification."
+description: "Intake workflow for content Roland delivers in ~/Downloads. Use this skill whenever he says there is a new article, glossary term, prose page or header image in the Downloads folder, asks to 'take it in', 'add the article', 'intake', or hands over a delivered Markdown file and image — even if he does not say 'skill'. It validates the frontmatter against src/content.config.ts, converts header images to 1200×630, and runs the full check and build verification."
 ---
 
 # Content intake
 
-Roland writes articles and glossary terms in Obsidian and delivers them as Markdown files plus optional header images in `~/Downloads`. This skill moves a delivery into the repo safely.
+Roland writes articles, glossary terms and prose pages in Obsidian and delivers them as Markdown files plus optional images in `~/Downloads`. This skill moves a delivery into the repo safely.
 
 There is no draft state: a content file in the repo is live with the next deploy. Only run this when Roland asks to add the delivered content. Never write or rewrite prose — the file is his text. Never change anything beyond what the intake steps below require. Commit and push rules: `.docs/workflow.md#git-commit-and-push`.
 
-Full rules per content type: `.docs/agentic-coding-news.md` (articles) and `.docs/glossar.md` (terms).
+Full rules per content type: `.docs/agentic-coding-news.md` (articles), `.docs/glossar.md` (terms) and `.docs/prose-pages.md` (prose pages).
 
 ## 1. Find the delivery
 
@@ -21,12 +21,13 @@ Read the delivered frontmatter and match its shape against the collection schema
 
 - **Article** → collection `agenticCodingNews`, file goes to `src/content/agentic-coding-news/<slug>.md`. Shape: `tldr`, `quoteText`, `quoteAuthor`, `quoteUrl`, FAQ with `question`/`answer`.
 - **Glossary term** → collection `glossar`, file goes to `src/content/glossar/<slug>.md`. Shape: `begriff`, `kurzdefinition`, `geprueft`, `anbieter`, `doku`, FAQ with `frage`/`antwort`.
+- **Prose page** → collection `prosePages`, file goes to `src/content/prose-pages/<slug>.md`. Shape: only `title` and `description` in the frontmatter, everything visible in the prose body. Ask Roland for the route (`src/pages/<slug>.astro`); it does not exist yet for a new page.
 
-If the shape fits neither, stop and ask. Slugs are the file name: lowercase ASCII, `ae`/`oe`/`ue`/`ss` instead of umlauts. Never rename a published file.
+If the shape fits none, stop and ask. Slugs are the file name: lowercase ASCII, `ae`/`oe`/`ue`/`ss` instead of umlauts. Never rename a published file.
 
 ## 3. Apply the intake edits
 
-Common to both lanes:
+Common to all lanes:
 
 - Remove a delivered `draft:` line if present. There is no draft state; the schema ignores the key.
 - Set `pubDate` to today (`YYYY-MM-DD`), the day the file enters the repo. Don't touch it again after that; later content changes go into `updatedDate`.
@@ -47,6 +48,13 @@ Glossary only:
 - Every slug in `verwandt` must exist in `src/content/glossar/`.
 - `sources` must be official Anthropic or OpenAI documentation pages.
 
+Prose page only:
+
+- No `pubDate`: the schema has no date fields; skip the common `pubDate` step.
+- Images: copy the delivered files into `src/content/prose-pages/_bilder/` unchanged (verify the real format with `file`). No 1200×630 conversion — that is for article header images only. Body images keep their natural ratio, and `astro:assets` optimizes them.
+- Replace a delivered workshop table with the marker `<p data-workshops></p>`, keeping heading and surrounding sentences. The page renders the table from `src/data/workshops.ts`. Say so in the report.
+- Images the markdown does not reference (portraits and the like): ask Roland where they go before adding a line for them. Write a factual alt text (the name for a portrait) and report that it is new.
+
 ## 4. Convert the header image
 
 Run the bundled script from the repo root:
@@ -63,7 +71,7 @@ It checks the real format (delivered PNGs are sometimes named `.jpg`), crops wit
 
 1. `npm run check` — 0 errors, 0 warnings, 0 hints. Schema errors name the file and the field.
 2. `npm run build` — the article or term is in `dist/` and the sitemap; articles also in `dist/agentic-coding-news/rss.xml`.
-3. `npx astro dev --background`, take the port from `npx astro dev status`, and open the page. Article: one workshop block before the second `##`, the mini ad under the TL;DR, FAQ and sources complete. Term: doc buttons, workshop block, related terms.
+3. `npx astro dev --background`, take the port from `npx astro dev status`, and open the page. Article: one workshop block before the second `##`, the mini ad under the TL;DR, FAQ and sources complete. Term: doc buttons, workshop block, related terms. Prose page: the workshop table at its marker position, images load, the nav marks the page active.
 4. 390px: no horizontal scroll, meaning `document.documentElement.scrollWidth` equals the viewport width. Watch long tables and code lines.
 
 ## 6. Report and commit
