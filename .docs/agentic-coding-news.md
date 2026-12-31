@@ -126,5 +126,5 @@ The overview has one workshop block after the newest article (`mtm_content=ueber
 
 1. Run `npm run check`. Schema errors name the file and field.
 2. Run `npm run build`: the article is in `dist/`, the sitemap and the RSS feed.
-3. Run `npx astro dev --background` and open the article: one workshop block before the second `##`, the mini ad below the TL;DR, the FAQ and sources complete.
+3. Run `npx astro dev --background` and open the article: one workshop block before the second `##`, the mini ad below the TL;DR, the FAQ and sources complete. End the report with the local link `http://localhost:<port>/agentic-coding-news/<slug>/` (port from `npx astro dev status`).
 4. Check that it works at 390px with no horizontal scroll (watch long tables and code lines).
