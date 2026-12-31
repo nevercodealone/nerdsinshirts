@@ -15,9 +15,11 @@ An agent is not done when it says it is done. It is done when it has **run the c
 | Visual | Screenshots at 390px and 1440px | Any UI or CSS change |
 | Overflow | `document.documentElement.scrollWidth` equals viewport width | Any UI or CSS change |
 | New content | New article or term present in `dist/`, the sitemap and (articles) RSS | Content changes |
+| Local link | `http://localhost:<port>/<path>` of every added or changed page, port from `npx astro dev status` | Every change |
 | Rich results | Google Rich Results Test on the live URL | After a new article ships |
 
 - **Report evidence, not claims.** Paste the check result and name what was looked at in the screenshots. "Should work" is not a result.
+- **End with the local link(s).** Every report shows `http://localhost:<port>/<path>` for each page touched, without being asked, so Roland can click and see.
 - **Report failures as failures.** If a check fails or was skipped, say so plainly.
 - **Fresh eyes.** For non-trivial changes, run a second review pass without the first pass's context: `/code-review` locally, or a separate agent that sees only the diff.
 
