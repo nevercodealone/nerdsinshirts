@@ -11,10 +11,10 @@ const { items } = Astro.props;
   <h2 id="faq-heading">Häufige Fragen</h2>
   {
     items.map(({ question, answer }) => (
-      <details>
-        <summary>{question}</summary>
+      <div class="news-faq__item">
+        <h3>{question}</h3>
         <p>{answer}</p>
-      </details>
+      </div>
     ))
   }
 </section>
