@@ -71,11 +71,11 @@ It checks the real format (delivered PNGs are sometimes named `.jpg`), crops wit
 
 1. `npm run check` — 0 errors, 0 warnings, 0 hints. Schema errors name the file and the field.
 2. `npm run build` — the article or term is in `dist/` and the sitemap; articles also in `dist/agentic-coding-news/rss.xml`.
-3. `npx astro dev --background`, take the port from `npx astro dev status`, and open the page. Article: one workshop block before the second `##`, the mini ad under the TL;DR, FAQ and sources complete. Term: doc buttons, workshop block, related terms. Prose page: the workshop table at its marker position, images load, the nav marks the page active.
+3. `npx astro dev --background`, take the port from `npx astro dev status`, and open the page. Article: one workshop block before the second `##`, the mini ad under the TL;DR, FAQ and sources complete. Term: doc buttons, workshop block, related terms. Prose page: the workshop table at its marker position, images load, the nav marks the page active. Note the local link for the report.
 4. 390px: no horizontal scroll, meaning `document.documentElement.scrollWidth` equals the viewport width. Watch long tables and code lines.
 
 ## 6. Report and commit
 
-Report which version was used and what changed between versions, the validation result, the `imageAlt` comparison, and the verification evidence.
+Report which version was used and what changed between versions, the validation result, the `imageAlt` comparison, the verification evidence, and the local link(s) of the added or changed pages (`http://localhost:<port>/<path>`, port from `npx astro dev status`). Show the links without being asked.
 
 Commits only when Roland asks, and only after the checks pass: one concern per commit, one line in English, imperative, starting with a capital letter and ending with a full stop, no trailers, author `Roland Golla <rolandgolla@gmail.com>` passed with `git -c`. Push only to `origin` and only when he asks.

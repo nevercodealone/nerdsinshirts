@@ -48,5 +48,5 @@ Same intake as articles, with these differences:
 
 1. `npm run check`, then `npx astro dev --background` (restart after schema changes).
 2. `npm run build`: the page is in `dist/` and the sitemap.
-3. Open the page: the workshop table sits at its marker position, images load, the nav marks the page active.
+3. Open the page: the workshop table sits at its marker position, images load, the nav marks the page active. End the report with the local link, port from `npx astro dev status`.
 4. 390px with no horizontal scroll.

@@ -12,6 +12,8 @@ npx astro dev --background   # dev server, always in background mode (status | l
 
 UI changes also need screenshots at 390px and 1440px with no horizontal scroll. Details: [.docs/workflow.md](.docs/workflow.md).
 
+Every report ends with the local link(s) of the pages you added or changed, e.g. `http://localhost:4321/agentic-coding-news/<slug>/`. Take the port from `npx astro dev status` and show the links without being asked.
+
 ## Hard rules
 
 1. No invented content. Text comes from content files, `src/data/workshops.ts` or fixed UI labels, and never includes prices. See [.docs/content.md](.docs/content.md).
