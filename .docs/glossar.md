@@ -71,5 +71,5 @@ Terms from A to Z with letter jump marks, as cards with term, provider badges an
 
 1. `npm run check`, then `npx astro dev --background`.
 2. `npm run build`: the term is in `dist/` and the sitemap.
-3. Open `/glossar/` and the term: doc buttons, one workshop block, FAQ and sources complete, related terms linked.
+3. Open `/glossar/` and the term: doc buttons, one workshop block, FAQ and sources complete, related terms linked. End the report with the local link(s), port from `npx astro dev status`.
 4. 390px with no horizontal scroll. To test the tooltip in headless Chrome, see [workflow.md](workflow.md#verify-ui-changes).
