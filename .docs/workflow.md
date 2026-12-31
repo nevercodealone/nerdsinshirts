@@ -12,6 +12,7 @@ npx astro dev status | logs | stop
 - Restart it after changing `src/content.config.ts` or `astro.config.mjs`. Schema changes are not picked up live.
 - Restart it after removing Tailwind classes. It can keep serving the old CSS rules.
 - Take the port from `npx astro dev status`. It is not always 4321.
+- **Always show the local link.** Every report ends with `http://localhost:<port>/<path>` for each added or changed page, so Roland can open it with one click. Never wait for him to ask.
 
 ## Checks (must pass before every commit)
 
